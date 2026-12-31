@@ -1,0 +1,11 @@
+__pycache__/
+out/
+.env
+*.onnx
+voices-*.bin
+.venv/
+venv/
+.venv/
+venv/
+.venv/
+venv/
